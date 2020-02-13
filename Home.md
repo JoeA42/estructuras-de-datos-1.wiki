@@ -6,4 +6,4 @@ siéntase libre de disfrutar este meme
 
 ### Para una lista de la bitácora por clase, siga el enlace inferior
 
-[Indice](https://github.com/JoeA42/estructuras-de-datos-1/wiki/Indice)
+# [Indice](https://github.com/JoeA42/estructuras-de-datos-1/wiki/Indice)
